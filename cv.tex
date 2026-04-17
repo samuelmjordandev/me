@@ -5,7 +5,7 @@
 % License : MIT
 %------------------------
 
-\documentclass[letterpaper,11pt]{article}
+\documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -19,6 +19,8 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{nicefrac}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
 \input{glyphtounicode}
 
 \pagestyle{fancy}
@@ -86,18 +88,12 @@
 
 %----------HEADING----------
 \begin{center}
-	\textbf{\Huge \scshape Samuel Musgrave Jordan} \\ \vspace{1pt}
-	\small +44 7470326602 $|$ \href{mailto:samuelmjordan@outlook.com}{\underline{samuelmjordan@outlook.com}} \\ \vspace{4pt}
-	\href{https://www.linkedin.com/in/samuel-musgrave-jordan}{\underline{linkedin}} $|$
-	\href{https://github.com/samuelmjordan}{\underline{github}} $|$
+	\textbf{\Huge \scshape Samuel Musgrave Jordan} \\ \vspace{2pt}
+	\small +44 7470 326602 \textbar{} \href{mailto:samuelmjordan@outlook.com}{\underline{samuelmjordan@outlook.com}} \textbar{}
+	\href{https://www.linkedin.com/in/samuel-musgrave-jordan}{\underline{linkedin}} \textbar{}
+	\href{https://github.com/samuelmjordan}{\underline{github}} \textbar{}
 	\href{https://samuelmjordan.dev}{\underline{samuelmjordan.dev}}
 \end{center}
-
-%----------Summary------------------
-\begin{center}
-	\small Backend engineer, 4 YoE across fintech and security. Java and Python, event-driven systems at scale. High-throughput event pipelines and stateful workflow orchestration.
-\end{center}
-\vspace{-6pt}
 
 %-----------EXPERIENCE-----------
 \section{Experience}
@@ -105,18 +101,18 @@
 
 \resumeSubheading
 {Abnormal AI}{London, UK}
-{Software Engineer {\normalfont $|$ Python, Django, Kafka}}{June 2026 -- Present}
+{Software Engineer {\normalfont \textbar{} Python, Django, Kafka}}{June 2026 -- Present}
 \resumeItemListStart
-\resumeItem{Joined the Data Ingestion Platform team, building pipelines feeding ML inference for account takeover detection at 8 billion events/day.}
+\resumeItem{Data Ingestion Platform team: pipelines feeding ML inference for account takeover detection at 8B events/day.}
 \resumeItemListEnd
 
 \resumeSubheading
 {Engine by Starling}{London, UK}
-{Software Engineer {\normalfont $|$ Java, Guice, Postgres, TeamCity, Kubernetes, AWS}}{August 2024 -- June 2026}
+{Software Engineer {\normalfont \textbar{} Java, Guice, Postgres, TeamCity, Kubernetes, AWS}}{August 2024 -- June 2026}
 \resumeItemListStart
 \resumeItem{Backend developer for Engine, a bank-in-a-box SaaS product operating as core infrastructure for banks worldwide.}
 \resumeItem{Delivered lending origination platform from conception to production within 9-month timeline, handling 10k+ concurrent in-flight applications.}
-\resumeItem{Built platform as graph-based state machine—clients design application journeys with automated decisioning, credit checks, fraud scoring, and 3rd party webhook integrations.}
+\resumeItem{Built platform as graph-based state machine---clients design application journeys with automated decisioning, credit checks, fraud scoring, and third-party webhook integrations.}
 \resumeItem{Architected async job orchestration system using Postgres-backed queues with exponential backoff and retry semantics, enabling reliable execution of multi-step workflows across system actions and applicant inputs.}
 \resumeItem{Led 3-person subteam developing visual configuration editor (drag-and-drop node-based UI) with visitor pattern validation engine to prevent invalid graphs including cycle detection and unreachable node identification.}
 \resumeItem{Scaled clients from single bespoke lending product per bank to 6+ self-configured products, eliminating weeks of engineering work per product launch.}
@@ -124,13 +120,13 @@
 
 \resumeSubheading
 {American Express}{Brighton/London, UK}
-{Software Engineer {\normalfont $|$ Java, Spring, Postgres, Kafka, Redis, Jenkins}}{September 2023 -- August 2024}
+{Software Engineer {\normalfont \textbar{} Java, Spring, Postgres, Kafka, Redis, Jenkins}}{September 2023 -- August 2024}
 \resumeItemListStart
 \resumeItem{Maintained global statements platform processing 10M+ daily documents.}
-\resumeItem{Participated in on-call rotation for production incident response and resolution.}
 \resumeItem{Built internal dev portal for dead letter queue management in event-driven architecture, enabling self-service job replay during incidents and reducing mean time to recovery.}
-\resumeItem{Delivered in-house statement generation platform replacing external vendor, saving £1M+ annually through microservice architecture with Kafka, Postgres, and Redis.}
+\resumeItem{Delivered in-house statement generation platform replacing external vendor, saving \pounds1M+ annually through microservice architecture with Kafka, Postgres, and Redis.}
 \resumeItem{Established CI/CD practices with Jenkins pipelines and comprehensive test coverage across services.}
+\resumeItem{Participated in on-call rotation for production incident response and resolution.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -139,17 +135,17 @@
 \section{Personal Projects}
 \resumeSubHeadingListStart
 \resumeProjectHeading
-{\textbf{\href{https://axolhost.com}{Game Server Hosting Platform}} $|$ \normalfont{Java, Spring, Next.js, Stripe}}{}
+{\textbf{\href{https://axolhost.com}{Game Server Hosting Platform}} \textbar{} \normalfont{Java, Spring, Next.js, Stripe}}{}
 \resumeItemListStart
 \resumeItem{Live Minecraft hosting platform with automated provisioning, Stripe billing, and paying customers.}
 \resumeItemListEnd
 \resumeProjectHeading
-{\textbf{\href{https://github.com/samuelmjordan/media-server}{Personal Media Server}} $|$ \normalfont{OCaml, Dream, HTMX}}{}
+{\textbf{\href{https://github.com/samuelmjordan/media-server}{Personal Media Server}} \textbar{} \normalfont{OCaml, Dream, HTMX}}{}
 \resumeItemListStart
 \resumeItem{Self-hosted streaming platform with automatic library scanning, metadata integration, and HLS transcoding.}
 \resumeItemListEnd
 \resumeProjectHeading
-{\textbf{\href{https://github.com/samuelmjordan/raytracer}{GPU Raytracer}} $|$ \normalfont{C++, OpenGL, GLSL}}{}
+{\textbf{\href{https://github.com/samuelmjordan/raytracer}{GPU Raytracer}} \textbar{} \normalfont{C++, OpenGL, GLSL}}{}
 \resumeItemListStart
 \resumeItem{GPU-accelerated raytracer with physically-based lighting rendered entirely in fragment shaders.}
 \resumeItemListEnd
@@ -158,11 +154,18 @@
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
-	\small{\item{
-	      \textbf{Languages}{: Java, Python, SQL} \\
-	      \textbf{Frameworks \& Libraries}{: Spring, Guice} \\
-	      \textbf{Developer Tools}{: Redis, Postgres, Kafka, Maven, Gradle, Jenkins, TeamCity, Kubernetes, Docker, AWS, Stripe} \\
-	      }}
+	\small\item
+	      \begin{minipage}[t]{0.48\textwidth}
+		      \textbf{Languages}: Java, Python, SQL \\
+		      \textbf{Backend}: Spring, Guice, Django \\
+		      \textbf{Data \& Messaging}: Postgres, Redis, Kafka
+	      \end{minipage}%
+	      \hfill
+	      \begin{minipage}[t]{0.48\textwidth}
+		      \textbf{Infrastructure}: AWS, Kubernetes, Docker \\
+		      \textbf{Observability}: Grafana, Prometheus, Splunk \\
+		      \textbf{Build \& CI}: Maven, Gradle, Jenkins, TeamCity
+	      \end{minipage}
 \end{itemize}
 
 %-----------EDUCATION-----------
