@@ -101,21 +101,25 @@
 
 \resumeSubheading
 {Abnormal AI}{London, UK}
-{Software Engineer {\normalfont \textbar{} Python, Django, Kafka}}{June 2026 -- Present}
+{Software Engineer II {\normalfont \textbar{} Python, Go, Django, TypeScript, React, Postgres, Kafka, Airflow}}{June 2026 -- Present}
 \resumeItemListStart
-\resumeItem{Data Ingestion Platform team: pipelines feeding ML inference for account takeover detection at 8B events/day.}
+\resumeItem{Data Integration Platform team at an AI email and SaaS security company: connect customers' Microsoft 365, Google Workspace, and Okta accounts to the pipelines behind account takeover detection, processing 8B events/day.}
+\resumeItem{Led migration of the ``test connection'' feature customers use to verify their integrations, replacing a legacy system with a single API and zero customer-facing regressions; built validation loop comparing old and new results on US and EU production data, enabling AI agents to write the migration code autonomously.}
+\resumeItem{Built secure self-service portal for early-access customers to share integration credentials, covering database schema, audit logging, REST API, and React UI; main build merged in about three days.}
+\resumeItem{Improved system reliability and reduced on-call load by fixing root causes, removing false alarms, and automating manual work, such as a job that adapts to late-arriving third-party sign-in logs; cut urgent pages from two of the team's noisiest alerts by about 90\%.}
+\resumeItem{Led response to high-severity production incident, contained same day; wrote postmortem and shipped follow-up fixes.}
+\resumeItem{Ship all production code through AI coding agents: write technical plans, direct implementation, then review, test, and validate before merging.}
 \resumeItemListEnd
 
 \resumeSubheading
 {Engine by Starling}{London, UK}
 {Software Engineer {\normalfont \textbar{} Java, Guice, Postgres, TeamCity, Kubernetes, AWS}}{August 2024 -- June 2026}
 \resumeItemListStart
-\resumeItem{Backend developer for Engine, a bank-in-a-box SaaS product operating as core infrastructure for banks worldwide.}
-\resumeItem{Delivered lending origination platform from conception to production within 9-month timeline, handling 10k+ concurrent in-flight applications.}
+\resumeItem{Delivered lending origination platform for Engine, a bank-in-a-box SaaS product, from conception to production within 9-month timeline, handling 10k+ concurrent in-flight applications.}
 \resumeItem{Built platform as graph-based state machine---clients design application journeys with automated decisioning, credit checks, fraud scoring, and third-party webhook integrations.}
 \resumeItem{Architected async job orchestration system using Postgres-backed queues with exponential backoff and retry semantics, enabling reliable execution of multi-step workflows across system actions and applicant inputs.}
 \resumeItem{Led 3-person subteam developing visual configuration editor (drag-and-drop UI) with visitor pattern validation engine to prevent invalid graphs including cycle detection and unreachable node identification.}
-\resumeItem{Scaled clients from single bespoke lending product per bank to 6+ self-configured products, eliminating weeks of engineering work per product launch.}
+\resumeItem{Enabled banks to configure and launch their own lending products, growing from one bespoke product per bank to 6+ and saving weeks of engineering work per launch.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -155,16 +159,16 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
 	\small\item
-	      \begin{minipage}[t]{0.48\textwidth}
-		      \textbf{Languages}: Java, Python, SQL \\
-		      \textbf{Backend}: Spring, Guice, Django \\
-		      \textbf{Data \& Messaging}: Postgres, Redis, Kafka
+	      \begin{minipage}[t]{0.45\textwidth}
+		      \textbf{Languages}: Java, Python, Go, TypeScript, SQL \\
+		      \textbf{Frameworks}: Spring, Guice, Django, React \\
+		      \textbf{Data \& Messaging}: Postgres, Redis, Kafka, Airflow
 	      \end{minipage}%
 	      \hfill
-	      \begin{minipage}[t]{0.48\textwidth}
+	      \begin{minipage}[t]{0.51\textwidth}
 		      \textbf{Infrastructure}: AWS, Kubernetes, Docker \\
 		      \textbf{Observability}: Grafana, Prometheus, Splunk \\
-		      \textbf{Build \& CI}: Maven, Gradle, Jenkins, TeamCity
+		      \textbf{Tooling}: Claude Code, Maven, Gradle, Jenkins, TeamCity
 	      \end{minipage}
 \end{itemize}
 
