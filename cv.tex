@@ -61,6 +61,16 @@
     \end{tabular*}\vspace{-7pt}
 }
 
+% company, location, current title, dates, previous title, dates
+\newcommand{\resumePromotedSubheading}[6]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\textbf{\small#3}} & \textit{\small #4} \\
+    \textit{\textbf{\small#5}} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
 \newcommand{\resumeSubSubheading}[2]{
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
@@ -103,34 +113,35 @@
 {Abnormal AI}{London, UK}
 {Software Engineer II {\normalfont \textbar{} Python, Go, Django, TypeScript, React, Postgres, Kafka, Airflow}}{June 2026 -- Present}
 \resumeItemListStart
-\resumeItem{Data Integration Platform team at an AI email and SaaS security company: connect customers' Microsoft 365, Google Workspace, and Okta accounts to the pipelines behind account takeover detection, processing 8B events/day.}
-\resumeItem{Led migration of the ``test connection'' feature customers use to verify their integrations, replacing a legacy system with a single API and zero customer-facing regressions; built validation loop comparing old and new results on US and EU production data, enabling AI agents to write the migration code autonomously.}
-\resumeItem{Built secure self-service portal for early-access customers to share integration credentials, covering database schema, audit logging, REST API, and React UI; main build merged in about three days.}
-\resumeItem{Improved system reliability and reduced on-call load by fixing root causes, removing false alarms, and automating manual work, such as a job that adapts to late-arriving third-party sign-in logs; cut urgent pages from two of the team's noisiest alerts by about 90\%.}
-\resumeItem{Led response to high-severity production incident, contained same day; wrote postmortem and shipped follow-up fixes.}
-\resumeItem{Ship all production code through AI coding agents: write technical plans, direct implementation, then review, test, and validate before merging.}
+\resumeItem{Led migration of the ``test connection'' feature customers use to verify their Microsoft 365, Google Workspace, and Okta integrations, replacing a legacy system with a single API and zero customer-facing regressions.}
+\resumeItem{Built validation loop comparing old and new results on US and EU production data, enabling AI agents to write the migration code autonomously.}
+\resumeItem{Develop the data integration platform behind account takeover detection, processing 8B events/day.}
+\resumeItem{Built secure self-service portal for early-access customers to share integration credentials, covering database schema, audit logging, REST API, and React UI.}
+\resumeItem{Cut urgent pages from two of the team's noisiest alerts by about 90\% by fixing root causes and automating manual work.}
+\resumeItem{Led response to high-severity production incident, contained same day; wrote postmortem and shipped fixes.}
+\resumeItem{Ship production code through AI coding agents: plan, direct implementation, then review, test, and validate.}
 \resumeItemListEnd
 
-\resumeSubheading
+\resumePromotedSubheading
 {Engine by Starling}{London, UK}
-{Software Engineer {\normalfont \textbar{} Java, Guice, Postgres, TeamCity, Kubernetes, AWS}}{August 2024 -- June 2026}
+{Software Engineer II {\normalfont \textbar{} Java, Guice, Postgres, TeamCity, Kubernetes, AWS}}{October 2025 -- June 2026}
+{Software Engineer I}{August 2024 -- October 2025}
 \resumeItemListStart
-\resumeItem{Delivered lending origination platform for Engine, a bank-in-a-box SaaS product, from conception to production within 9-month timeline, handling 10k+ concurrent in-flight applications.}
+\resumeItem{Delivered lending origination platform for Engine, a bank-in-a-box SaaS product, from concept to production in 9 months, handling 10k+ concurrent in-flight applications.}
 \resumeItem{Built platform as graph-based state machine---clients design application journeys with automated decisioning, credit checks, fraud scoring, and third-party webhook integrations.}
-\resumeItem{Architected async job orchestration system using Postgres-backed queues with exponential backoff and retry semantics, enabling reliable execution of multi-step workflows across system actions and applicant inputs.}
-\resumeItem{Led 3-person subteam developing visual configuration editor (drag-and-drop UI) with visitor pattern validation engine to prevent invalid graphs including cycle detection and unreachable node identification.}
+\resumeItem{Architected async job orchestration system using Postgres-backed queues with exponential backoff and retry semantics for reliable multi-step workflows.}
+\resumeItem{Led 3-person subteam building drag-and-drop configuration editor, with a validation engine that prevents cycles and unreachable nodes.}
 \resumeItem{Enabled banks to configure and launch their own lending products, growing from one bespoke product per bank to 6+ and saving weeks of engineering work per launch.}
 \resumeItemListEnd
 
-\resumeSubheading
+\resumePromotedSubheading
 {American Express}{Brighton/London, UK}
-{Software Engineer {\normalfont \textbar{} Java, Spring, Postgres, Kafka, Redis, Jenkins}}{September 2022 -- August 2024}
+{Software Engineer III {\normalfont \textbar{} Java, Spring, Postgres, Kafka, Redis, Jenkins}}{August 2023 -- August 2024}
+{Graduate Technology Engineer}{September 2022 -- August 2023}
 \resumeItemListStart
-\resumeItem{Maintained global statements platform processing 10M+ daily documents.}
-\resumeItem{Built internal dev portal for dead letter queue management in event-driven architecture, enabling self-service job replay during incidents and reducing mean time to recovery.}
 \resumeItem{Delivered in-house statement generation platform replacing external vendor, saving \pounds1M+ annually through microservice architecture with Kafka, Postgres, and Redis.}
-\resumeItem{Established CI/CD practices with Jenkins pipelines and comprehensive test coverage across services.}
-\resumeItem{Participated in on-call rotation for production incident response and resolution.}
+\resumeItem{Built internal dev portal for dead letter queue management, enabling self-service job replay during incidents and reducing mean time to recovery.}
+\resumeItem{Supported global statements platform processing 10M+ documents daily.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
